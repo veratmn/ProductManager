@@ -111,6 +111,7 @@
                     that industry veterans quickly scramble to copy. As a PM, I love wearing multiple hats
                     and taking full ownership over the product lifecycle, blending analytical rigor with
                     out-of-the-box ideation to turn ambitious visions into scalable, revenue-driving realities.
+                    Today I also build products hands-on with AI, from a mobile app to AI agents and automations.
                 </p>
                 <button class="bio-chevron-btn" onclick="toggleBio(this)" aria-expanded="false" aria-label="Expand bio">
                     <span class="chevron rotated" aria-hidden="true">
@@ -188,12 +189,37 @@
                     <h2 class="section-title">Experience</h2>
 
                     <article class="card exp-card">
+                        <button class="exp-header" onclick="toggleExp(this)" aria-expanded="false" aria-controls="exp-builder">
+                            <div class="exp-avatar" aria-hidden="true">PB</div>
+                            <div class="exp-meta">
+                                <span class="exp-role">Product Builder</span>
+                                <span class="exp-company">Independent</span>
+                                <span class="exp-dates">2026 – Present</span>
+                            </div>
+                            <span class="chevron rotated" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="18 15 12 9 6 15"></polyline>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="exp-body" id="exp-builder">
+                            <p class="exp-description">Building products hands-on with AI and advising early-stage founders.</p>
+                            <p class="exp-achievements-title">Key Achievements</p>
+                            <ul class="exp-achievements">
+                                <li><strong>Activity Match:</strong> building a swipe-to-match mobile app for discovering activities with friends, from MVP definition to a working product, using Claude Code.</li>
+                                <li><strong>AI Automation:</strong> built an AI agent that handles lesson scheduling and payment tracking for a language tutor.</li>
+                                <li><strong>Startup Advisory:</strong> advising early-stage founders on product strategy and prioritization.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="card exp-card">
                         <button class="exp-header" onclick="toggleExp(this)" aria-expanded="false" aria-controls="exp-selectel">
                             <div class="exp-avatar" aria-hidden="true">SE</div>
                             <div class="exp-meta">
-                                <span class="exp-role">Product Manager</span>
+                                <span class="exp-role">Product Manager / Product Owner</span>
                                 <span class="exp-company">Selectel</span>
-                                <span class="exp-dates">Sep 2021 – Aug 2024</span>
+                                <span class="exp-dates">2021 – 2024</span>
                             </div>
                             <span class="chevron rotated" aria-hidden="true">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -202,12 +228,12 @@
                             </span>
                         </button>
                         <div class="exp-body" id="exp-selectel">
-                            <p class="exp-description">Owned product vision, strategy, and roadmap for a portfolio of 5 products, operating autonomously to drive full-lifecycle execution.</p>
+                            <p class="exp-description">Owned strategy, roadmap and KPIs for a portfolio of 5 B2B &amp; B2C IaaS cloud products used by 25K+ users, working autonomously across the full product lifecycle.</p>
                             <p class="exp-achievements-title">Key Achievements</p>
                             <ul class="exp-achievements">
-                                <li>Created and launched a new first-to-market product from scratch, driving <strong>7% revenue growth</strong> within 6 months.</li>
-                                <li>Reduced time-to-value for backup users by redesigning user flow, <strong>increasing revenue by 5%</strong>.</li>
-                                <li>Led product discovery through <strong>20+ structured customer interviews</strong> and built self-serve dashboards using SQL, Qlik, and Python.</li>
+                                <li>Launched a zero-to-one, first-of-its-kind cloud storage product in the Russian market: <strong>+7% revenue</strong> in 6 months.</li>
+                                <li>Redesigned the Backup Now user journey, ending recurring complaints and <strong>lifting revenue 5%</strong>.</li>
+                                <li>Ran the A/B test behind the "VM Freeze" launch (<strong>9% adoption</strong>) and <strong>20+ customer interviews</strong>; built self-serve dashboards with SQL and Python.</li>
                             </ul>
                         </div>
                     </article>
@@ -216,9 +242,9 @@
                         <button class="exp-header" onclick="toggleExp(this)" aria-expanded="false" aria-controls="exp-forvis">
                             <div class="exp-avatar" aria-hidden="true">FO</div>
                             <div class="exp-meta">
-                                <span class="exp-role">Marketing &amp; Analytics Operations Intern</span>
+                                <span class="exp-role">Marketing Operations Assistant</span>
                                 <span class="exp-company">Forvis Mazars</span>
-                                <span class="exp-dates">Sep 2025 – Feb 2026</span>
+                                <span class="exp-dates">2025 – 2026</span>
                             </div>
                             <span class="chevron rotated" aria-hidden="true">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -227,11 +253,11 @@
                             </span>
                         </button>
                         <div class="exp-body" id="exp-forvis">
-                            <p class="exp-description">Built and automated multi-team tracking systems and workflows.</p>
+                            <p class="exp-description">Built and automated tracking and reporting workflows for global marketing teams.</p>
                             <p class="exp-achievements-title">Key Achievements</p>
                             <ul class="exp-achievements">
-                                <li>Sole owner of a campaign tracking system in Monday.com giving <strong>3 global teams real-time visibility</strong>, eliminating manual reporting.</li>
-                                <li>Built a LinkedIn engagement workflow using a <strong>Microsoft Copilot agent</strong> to automate partner activity analysis.</li>
+                                <li>Sole owner of a campaign tracking system in Monday.com: <strong>3 global teams</strong> got real-time visibility and manual reporting disappeared.</li>
+                                <li>Developed an <strong>AI agent</strong> for LinkedIn engagement analysis; the team adopted the workflow.</li>
                             </ul>
                         </div>
                     </article>
@@ -247,6 +273,20 @@
                 <div class="award-meta">
                     <span class="award-title">Eiffel Excellence Scholarship Winner</span>
                     <p class="award-desc">Awarded by the French Ministry of Foreign Affairs. Selected among ~350 recipients out of 1000+ international applicants.</p>
+                </div>
+            </div>
+            <div class="card award-card">
+                <div class="award-icon" aria-hidden="true">🎓</div>
+                <div class="award-meta">
+                    <span class="award-title">Honors Graduate, LETI</span>
+                    <p class="award-desc">Top 20% of the faculty. Bachelor's thesis ranked top 3 of 75 graduates.</p>
+                </div>
+            </div>
+            <div class="card award-card">
+                <div class="award-icon" aria-hidden="true">🥈</div>
+                <div class="award-meta">
+                    <span class="award-title">2nd place, Miro x Kiro Hackathon</span>
+                    <p class="award-desc">Co-built an AI-powered social discovery prototype in a 4-person team.</p>
                 </div>
             </div>
         </section>
