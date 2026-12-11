@@ -111,6 +111,8 @@
                     that industry veterans quickly scramble to copy. As a PM, I love wearing multiple hats
                     and taking full ownership over the product lifecycle, blending analytical rigor with
                     out-of-the-box ideation to turn ambitious visions into scalable, revenue-driving realities.
+                    Today I also build products hands-on with AI: a mobile app, AI agents and automations,
+                    from the first idea to a working prototype.
                 </p>
                 <button class="bio-chevron-btn" onclick="toggleBio(this)" aria-expanded="false" aria-label="Expand bio">
                     <span class="chevron rotated" aria-hidden="true">
@@ -138,6 +140,8 @@
                 <span class="tag" role="listitem">Stakeholder Management</span>
                 <span class="tag" role="listitem">Jira &amp; Confluence</span>
                 <span class="tag" role="listitem">Experimentation (A/B Testing)</span>
+                <span class="tag" role="listitem">AI Agents &amp; Automation</span>
+                <span class="tag" role="listitem">AI-Assisted Product Building</span>
             </div>
         </section>
 
@@ -167,7 +171,8 @@
                             <div class="edu-meta">
                                 <span class="edu-degree">M.Sc.</span>
                                 <span class="edu-school">Clermont School of Business</span>
-                                <span class="edu-field">International Commerce and Digital Marketing</span>
+                                <span class="edu-field">International Commerce and Digital Marketing · GPA 17/20</span>
+                                <span class="edu-field">Eiffel Excellence Scholarship holder</span>
                             </div>
                         </div>
                         <div class="edu-divider"></div>
@@ -176,7 +181,18 @@
                             <div class="edu-meta">
                                 <span class="edu-degree">B.Sc.</span>
                                 <span class="edu-school">ETU "LETI"</span>
-                                <span class="edu-field">Informatics and Computer Engineering</span>
+                                <span class="edu-field">Informatics and Computer Engineering · GPA 4.95/5</span>
+                                <span class="edu-field">Honors Graduate, top 20% of faculty</span>
+                            </div>
+                        </div>
+                        <div class="edu-divider"></div>
+                        <span class="edu-section-label">Certifications</span>
+                        <div class="edu-entry">
+                            <div class="edu-meta">
+                                <span class="edu-field">Data-Driven Product Management – LinkedIn Learning</span>
+                                <span class="edu-field">Foundations of User Experience Design – Google</span>
+                                <span class="edu-field">Google Analytics Individual Qualification – Google Skillshop</span>
+                                <span class="edu-field">Introduction to Machine Learning – HSE University and Yandex School of Data Analysis</span>
                             </div>
                         </div>
                     </div>
@@ -188,12 +204,38 @@
                     <h2 class="section-title">Experience</h2>
 
                     <article class="card exp-card">
+                        <button class="exp-header" onclick="toggleExp(this)" aria-expanded="false" aria-controls="exp-builder">
+                            <div class="exp-avatar" aria-hidden="true">PB</div>
+                            <div class="exp-meta">
+                                <span class="exp-role">Product Builder</span>
+                                <span class="exp-company">Independent product development &amp; startup advisory</span>
+                                <span class="exp-dates">2026 – Present</span>
+                            </div>
+                            <span class="chevron rotated" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="18 15 12 9 6 15"></polyline>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="exp-body" id="exp-builder">
+                            <p class="exp-description">Building products hands-on with AI, from the first idea to a working prototype, and advising early-stage founders.</p>
+                            <p class="exp-achievements-title">Key Projects</p>
+                            <ul class="exp-achievements">
+                                <li><strong>Activity Match:</strong> building a swipe-to-match mobile app for discovering activities with friends using Claude Code. Defined the MVP scope, user journeys and engagement mechanics.</li>
+                                <li><strong>AI Automation:</strong> developed an AI agent to support lesson scheduling, rescheduling and payment tracking for a language tutor.</li>
+                                <li><strong>Startup Advisory:</strong> advised early-stage founders on product strategy, prioritization and product improvement opportunities.</li>
+                                <li><strong>Cham:</strong> co-built an AI-powered social discovery prototype that recommends personalized events and lets attendees chat before meeting in person. <strong>2nd place</strong> at the Miro x Kiro Hackathon.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="card exp-card">
                         <button class="exp-header" onclick="toggleExp(this)" aria-expanded="false" aria-controls="exp-selectel">
                             <div class="exp-avatar" aria-hidden="true">SE</div>
                             <div class="exp-meta">
-                                <span class="exp-role">Product Manager</span>
+                                <span class="exp-role">Product Manager / Product Owner</span>
                                 <span class="exp-company">Selectel</span>
-                                <span class="exp-dates">Sep 2021 – Aug 2024</span>
+                                <span class="exp-dates">2021 – 2024</span>
                             </div>
                             <span class="chevron rotated" aria-hidden="true">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -202,12 +244,14 @@
                             </span>
                         </button>
                         <div class="exp-body" id="exp-selectel">
-                            <p class="exp-description">Owned product vision, strategy, and roadmap for a portfolio of 5 products, operating autonomously to drive full-lifecycle execution.</p>
+                            <p class="exp-description">Owned product vision, strategy, roadmap and KPIs for a portfolio of <strong>5 B2B &amp; B2C IaaS cloud products serving 25K+ users</strong>, operating autonomously to drive full-lifecycle execution.</p>
                             <p class="exp-achievements-title">Key Achievements</p>
                             <ul class="exp-achievements">
-                                <li>Created and launched a new first-to-market product from scratch, driving <strong>7% revenue growth</strong> within 6 months.</li>
-                                <li>Reduced time-to-value for backup users by redesigning user flow, <strong>increasing revenue by 5%</strong>.</li>
+                                <li>Launched a zero-to-one, first-of-its-kind cloud storage product in the Russian market, owning discovery, solution design and pricing; drove <strong>7% revenue growth</strong> within 6 months.</li>
+                                <li>Redesigned the Backup Now user journey by removing mandatory scheduling, ending recurring customer complaints and <strong>increasing revenue by 5%</strong>.</li>
+                                <li>Designed, ran and analyzed A/B tests, including one that led to the "VM Freeze" launch (<strong>9% user adoption</strong>).</li>
                                 <li>Led product discovery through <strong>20+ structured customer interviews</strong> and built self-serve dashboards using SQL, Qlik, and Python.</li>
+                                <li>Managed the backlog and wrote product requirements as part of a 7-person cross-functional Agile team (Engineering, UX, QA), and partnered with Sales, Marketing and Support on go-to-market.</li>
                             </ul>
                         </div>
                     </article>
@@ -216,9 +260,9 @@
                         <button class="exp-header" onclick="toggleExp(this)" aria-expanded="false" aria-controls="exp-forvis">
                             <div class="exp-avatar" aria-hidden="true">FO</div>
                             <div class="exp-meta">
-                                <span class="exp-role">Marketing &amp; Analytics Operations Intern</span>
+                                <span class="exp-role">Marketing Operations Assistant</span>
                                 <span class="exp-company">Forvis Mazars</span>
-                                <span class="exp-dates">Sep 2025 – Feb 2026</span>
+                                <span class="exp-dates">2025 – 2026</span>
                             </div>
                             <span class="chevron rotated" aria-hidden="true">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -231,7 +275,8 @@
                             <p class="exp-achievements-title">Key Achievements</p>
                             <ul class="exp-achievements">
                                 <li>Sole owner of a campaign tracking system in Monday.com giving <strong>3 global teams real-time visibility</strong>, eliminating manual reporting.</li>
-                                <li>Built a LinkedIn engagement workflow using a <strong>Microsoft Copilot agent</strong> to automate partner activity analysis.</li>
+                                <li>Developed an <strong>AI agent</strong> for LinkedIn engagement analysis, creating an automated workflow adopted by the team.</li>
+                                <li>Managed expert content in a corporate CMS: <strong>40+ articles</strong> published, formatted and organized.</li>
                             </ul>
                         </div>
                     </article>
@@ -247,6 +292,20 @@
                 <div class="award-meta">
                     <span class="award-title">Eiffel Excellence Scholarship Winner</span>
                     <p class="award-desc">Awarded by the French Ministry of Foreign Affairs. Selected among ~350 recipients out of 1000+ international applicants.</p>
+                </div>
+            </div>
+            <div class="card award-card">
+                <div class="award-icon" aria-hidden="true">🎓</div>
+                <div class="award-meta">
+                    <span class="award-title">Honors Graduate, LETI</span>
+                    <p class="award-desc">Top 20% of the faculty. Bachelor's thesis ranked top 3 of 75 graduates.</p>
+                </div>
+            </div>
+            <div class="card award-card">
+                <div class="award-icon" aria-hidden="true">🥈</div>
+                <div class="award-meta">
+                    <span class="award-title">2nd place, Miro x Kiro Hackathon</span>
+                    <p class="award-desc">Co-built an AI-powered social discovery prototype in a 4-person team.</p>
                 </div>
             </div>
         </section>
