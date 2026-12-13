@@ -275,6 +275,14 @@ body {
 
 .tag:hover { background: #eaebee; }
 
+.tag--accent,
+.tag--accent:hover {
+    background: #111111;
+    border-color: #111111;
+    color: #ffffff;
+    font-weight: 600;
+}
+
 /* =========================================
    STATS вЂ” two centered cards
    ========================================= */
